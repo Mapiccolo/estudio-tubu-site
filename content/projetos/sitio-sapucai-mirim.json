@@ -1,5 +1,5 @@
 {
-  "titulo": "Sítio Sapucaí Mirim",
+  "titulo": "Casa Passarim",
   "publicado": true,
   "ordem": 3,
   "capa": "/media/sitio-sapucai-mirim/sitio-sapucai-mirim-36.jpg",
@@ -125,7 +125,7 @@
       "lado_a_lado": false
     }
   ],
-  "texto": "Reforma de casa familiar na Serra da Mantiqueira.",
+  "texto": "A ideia inicial para o projeto reforma deste complexo de casas na Serra da Mantiqueira era conectar ",
   "localizacao": "Sapucaí Mirim, Minas Gerais",
   "ano": "2023",
   "area": "300m2",
