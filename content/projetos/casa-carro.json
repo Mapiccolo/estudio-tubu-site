@@ -5,6 +5,22 @@
     {
       "imagem": "/media/casa-carro/casa-carro-01.jpg",
       "lado_a_lado": false
+    },
+    {
+      "imagem": "/media/casa-carro/DSCF1615.JPG",
+      "lado_a_lado": false
+    },
+    {
+      "imagem": "/media/casa-carro/capa.jpg",
+      "lado_a_lado": false
+    },
+    {
+      "imagem": "/media/casa-carro/capa 2.jpg",
+      "lado_a_lado": false
+    },
+    {
+      "imagem": "/media/casa-carro/Esquema caixa - usos.png",
+      "lado_a_lado": false
     }
   ]
 }
