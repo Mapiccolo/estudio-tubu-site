@@ -21,6 +21,14 @@
     {
       "imagem": "/media/casa-carro/Esquema caixa - usos.png",
       "lado_a_lado": false
+    },
+    {
+      "imagem": "/media/casa-carro/Esquema caixa com carro.png",
+      "lado_a_lado": false
+    },
+    {
+      "imagem": "/media/casa-carro/Esquema caixa.png",
+      "lado_a_lado": false
     }
   ]
 }
