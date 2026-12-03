@@ -9,6 +9,14 @@
       "lado_a_lado": false
     },
     {
+      "imagem": "/media/sitio-sapucai-mirim/sitio-sapucai-mirim-53.jpg",
+      "lado_a_lado": true
+    },
+    {
+      "imagem": "/media/sitio-sapucai-mirim/sitio-sapucai-mirim-54.jpg",
+      "lado_a_lado": false
+    },
+    {
       "imagem": "/media/sitio-sapucai-mirim/sitio-sapucai-mirim-02.jpg",
       "lado_a_lado": true
     },
@@ -134,14 +142,6 @@
     },
     {
       "imagem": "/media/sitio-sapucai-mirim/sitio-sapucai-mirim-51.jpg",
-      "lado_a_lado": false
-    },
-    {
-      "imagem": "/media/sitio-sapucai-mirim/sitio-sapucai-mirim-53.jpg",
-      "lado_a_lado": true
-    },
-    {
-      "imagem": "/media/sitio-sapucai-mirim/sitio-sapucai-mirim-54.jpg",
       "lado_a_lado": false
     }
   ],
