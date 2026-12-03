@@ -93,6 +93,22 @@
       "lado_a_lado": false
     },
     {
+      "imagem": "/media/sitio-sapucai-mirim/sitio-sapucai-mirim-43.jpg",
+      "lado_a_lado": false
+    },
+    {
+      "imagem": "/media/sitio-sapucai-mirim/sitio-sapucai-mirim-51.jpg",
+      "lado_a_lado": false
+    },
+    {
+      "imagem": "/media/sitio-sapucai-mirim/sitio-sapucai-mirim-49.jpg",
+      "lado_a_lado": true
+    },
+    {
+      "imagem": "/media/sitio-sapucai-mirim/sitio-sapucai-mirim-52.jpg",
+      "lado_a_lado": false
+    },
+    {
       "imagem": "/media/sitio-sapucai-mirim/sitio-sapucai-mirim-32.jpg",
       "lado_a_lado": false
     },
@@ -113,28 +129,12 @@
       "lado_a_lado": false
     },
     {
-      "imagem": "/media/sitio-sapucai-mirim/sitio-sapucai-mirim-43.jpg",
+      "imagem": "/media/sitio-sapucai-mirim/sitio-sapucai-mirim-48.jpg",
       "lado_a_lado": false
     },
     {
       "imagem": "/media/sitio-sapucai-mirim/sitio-sapucai-mirim-47.jpg",
       "lado_a_lado": true
-    },
-    {
-      "imagem": "/media/sitio-sapucai-mirim/sitio-sapucai-mirim-48.jpg",
-      "lado_a_lado": false
-    },
-    {
-      "imagem": "/media/sitio-sapucai-mirim/sitio-sapucai-mirim-49.jpg",
-      "lado_a_lado": true
-    },
-    {
-      "imagem": "/media/sitio-sapucai-mirim/sitio-sapucai-mirim-52.jpg",
-      "lado_a_lado": false
-    },
-    {
-      "imagem": "/media/sitio-sapucai-mirim/sitio-sapucai-mirim-51.jpg",
-      "lado_a_lado": false
     }
   ],
   "texto": "Reforma de casa familiar na Serra da Mantiqueira.",
