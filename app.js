@@ -164,7 +164,7 @@ function projeto(slug) {
     <section class="fim">
       <div><h1>${esc(p.titulo)}</h1><p class="sub">${[p.localizacao, p.ano].filter(Boolean).map(esc).join(" · ")}</p></div>
       <div>
-        ${p.texto ? `<p class="texto">${esc(p.texto)}</p>` : ""}
+        ${p.texto ? `<p class="texto">${esc(p.texto.trim())}</p>` : ""}
         ${ficha.length ? `<dl class="ficha">${ficha.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl>` : ""}
       </div>
     </section>
