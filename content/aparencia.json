@@ -1,4 +1,5 @@
 {
+  "home_logo": "Cinza",
   "projetos_fundo": "Cinza quente",
   "projetos_formas": "Cinza frio",
   "projetos_texto": "Grafite",
@@ -7,6 +8,5 @@
   "sobre_texto": "Grafite",
   "contato_fundo": "Vinho",
   "contato_formas": "Rosa",
-  "contato_texto": "Grafite",
-  "home_logo": "Grafite"
+  "contato_texto": "Grafite"
 }
