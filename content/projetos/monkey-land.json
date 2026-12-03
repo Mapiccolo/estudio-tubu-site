@@ -77,11 +77,13 @@
       "lado_a_lado": false
     }
   ],
-  "texto": "Projeto e obra para agência de publicidade Monkey Land, que ocupa uma típica “casinha de vó” numa charmosa rua de Pinheiros.",
+  "texto": "Projeto e obra para agência de publicidade Monkey Land, que ocupa uma típica “casinha de vó” numa charmosa rua de Pinheiros. ",
   "localizacao": "Pinheiros, São Paulo",
   "ano": "2023",
+  "area": "300m2",
   "colaboradores": "Lucas Millher",
   "fotografia": "Ana Helena Lima",
+  "construcao": "Leonardo",
   "cor_fundo": "Cinza frio",
   "cor_texto": "Grafite"
 }
