@@ -7,6 +7,18 @@
       "lado_a_lado": false
     },
     {
+      "imagem": "/media/casa-carro/Esquema caixa.png",
+      "lado_a_lado": false
+    },
+    {
+      "imagem": "/media/casa-carro/Esquema caixa com carro.png",
+      "lado_a_lado": false
+    },
+    {
+      "imagem": "/media/casa-carro/Esquema caixa - usos.png",
+      "lado_a_lado": false
+    },
+    {
       "imagem": "/media/casa-carro/DSCF1615.JPG",
       "lado_a_lado": false
     },
@@ -16,18 +28,6 @@
     },
     {
       "imagem": "/media/casa-carro/capa 2.jpg",
-      "lado_a_lado": false
-    },
-    {
-      "imagem": "/media/casa-carro/Esquema caixa - usos.png",
-      "lado_a_lado": false
-    },
-    {
-      "imagem": "/media/casa-carro/Esquema caixa com carro.png",
-      "lado_a_lado": false
-    },
-    {
-      "imagem": "/media/casa-carro/Esquema caixa.png",
       "lado_a_lado": false
     }
   ]
