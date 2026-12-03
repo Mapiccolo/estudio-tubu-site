@@ -1,6 +1,7 @@
 {
   "titulo": "Casa Carro",
   "publicado": true,
+  "capa": "/media/casa-carro/casa-carro-01.jpg",
   "fotos": [
     {
       "imagem": "/media/casa-carro/casa-carro-01.jpg",
