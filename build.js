@@ -1,4 +1,4 @@
-// Junta todos os projetos em content/projetos.json (roda sozinho na Vercel a cada alteração).
+// Junta todos os projetos em content/projetos.json (roda sozinho no Cloudflare a cada alteração).
 // Não precisa de nenhuma dependência: só Node.
 const fs = require("fs");
 const path = require("path");
