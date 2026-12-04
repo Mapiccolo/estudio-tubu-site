@@ -158,7 +158,7 @@ content:
         options:
           values: [Grafite, Off White, Cinza, Cinza frio, Cinza quente, Verde musgo, Vinho, Vermelho, Laranja, Rosa, Azul]
       - name: sobre_formas
-        label: Página Sobre — cor das formas, faixas e arcos (vazio = Rosa)
+        label: Página Sobre — cor das formas, as mesmas da home (vazio = Rosa)
         type: select
         options:
           values: [Grafite, Off White, Cinza, Cinza frio, Cinza quente, Verde musgo, Vinho, Vermelho, Laranja, Rosa, Azul]
