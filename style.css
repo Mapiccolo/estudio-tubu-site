@@ -6,9 +6,9 @@ a{color:inherit;text-decoration:none}
 a:hover{opacity:.6}
 img{display:block}
 
-/* logo: PNG usado como máscara, pinta com a cor do texto */
-.logo{display:block;width:88px;aspect-ratio:791/794;background:currentColor;
-  -webkit-mask:url(media/logo-tubu.png) center/contain no-repeat;mask:url(media/logo-tubu.png) center/contain no-repeat}
+/* logo "Estúdio tubù": PNG usado como máscara, pinta com a cor do texto escolhida no painel */
+.logo{display:block;width:140px;aspect-ratio:1245/794;background:currentColor;
+  -webkit-mask:url(media/logo-estudio-tubu-vertical.png) center/contain no-repeat;mask:url(media/logo-estudio-tubu-vertical.png) center/contain no-repeat}
 
 /* PROJETOS: página verde, lista à esquerda e thumbnails à direita */
 .projetos{position:relative}
@@ -29,18 +29,8 @@ img{display:block}
 /* MENU: projetos, sobre (canto superior direito) */
 .menu{display:flex;gap:28px;font-size:15px;font-weight:400;letter-spacing:.01em}
 .menu a[aria-current]{text-decoration:underline;text-underline-offset:4px}
-/* na abertura: menu no canto superior direito, no mesmo lugar das outras páginas */
-.abertura .menu{position:fixed;top:40px;right:var(--m);z-index:3}
 
-/* ABERTURA: a arte da marca (2282 × 1282) cobre a tela inteira; logo "Estúdio tubù" vertical no lugar do logotipo */
-.abertura{--u:calc((max(100vw, 100vh * 2282 / 1282) + 6px) / 2282);position:fixed;inset:0;overflow:hidden}
-.palco-abertura{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:calc(var(--u) * 2282);height:calc(var(--u) * 1282)}
-.abertura-fundo{position:absolute;inset:0;width:100%;height:100%}
-.abertura-logo{position:absolute;margin:0;left:calc(var(--u) * 630);top:calc(var(--u) * 474);width:calc(var(--u) * 520)}
-/* logo em PNG usado como máscara: pinta com a cor escolhida no painel (cor do texto da página) */
-.abertura-logo{aspect-ratio:1245/794;background:currentColor;-webkit-mask:url(media/logo-estudio-tubu-vertical.png) center/contain no-repeat;mask:url(media/logo-estudio-tubu-vertical.png) center/contain no-repeat}
-
-/* SOBRE: mesma arte da home (2282 × 1282) parada no fundo cobrindo a tela.
+/* SOBRE: arte da marca (a da antiga página inicial, 2282 × 1282) parada no fundo cobrindo a tela.
    Cabeçalho fixo; abaixo dele o conteúdo rola sem barra visível: texto à esquerda,
    foto da Marina à direita com os contatos logo abaixo */
 .sobre{height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
@@ -80,7 +70,7 @@ img{display:block}
 .projeto{min-height:100vh}
 .projeto .proj-topo{position:sticky;top:0}
 .proj-topo{position:relative;flex:none;z-index:2;display:flex;justify-content:space-between;align-items:flex-start;padding:40px var(--m);font-size:14px}
-.proj-topo .logo{width:88px}
+.proj-topo .logo{width:140px}
 .fotos{display:flex;flex-direction:column;align-items:center;gap:80px;padding:40px var(--m) 0}
 .fotos img{width:auto;max-width:min(100%,1180px);max-height:90vh;height:auto}
 /* duas fotos na mesma linha (marcadas "lado a lado" no painel): o par ocupa a mesma largura
@@ -98,15 +88,10 @@ img{display:block}
 .proj-rodape{display:flex;justify-content:space-between;gap:24px;padding:40px var(--m);font-size:14px}
 .vazio{width:100%;max-width:1180px;aspect-ratio:3/2;border:1px solid currentColor;opacity:.4;display:flex;align-items:center;justify-content:center;font-size:14px}
 
-/* celular em pé */
-@media (max-aspect-ratio:4/5){
-  /* logo: alinhado à esquerda da tela, para não ser cortado */
-  .abertura-logo{left:calc(var(--u) * 1141 - 50vw + 24px);width:min(62vw, 380px)}
-}
 
 @media (max-width:760px){
   :root{--m:20px}
-  .logo,.proj-topo .logo{width:68px}
+  .logo,.proj-topo .logo{width:104px}
   .lista-projetos{max-width:none}
   .lista-projetos a{display:block;padding:6px 0}
   /* no celular a lista some e o nome de cada projeto aparece logo acima da foto */
