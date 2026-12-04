@@ -144,21 +144,21 @@ function projeto(slug) {
   cores(CORES[p.cor_fundo], CORES[p.cor_texto]);
   document.title = `${p.titulo} — ${E.nome || "Estúdio Tubu"}`;
   const ficha = [["Localização", p.localizacao], ["Ano", p.ano], ["Área", p.area], ["Colaboradores", p.colaboradores],
-    ["Fotografia", p.fotografia], ["Construção", p.construcao]].filter(([, v]) => v);
+    ["Fotografia", p.fotografia], ["Construção", p.construcao],
+    // itens que a Marina acrescenta no painel (ex.: Marcenaria)
+    ...(p.ficha_extra || []).map((x) => [esc(x && x.item), x && x.valor])].filter(([k, v]) => k && v);
   const fotos = listaFotos(p);
   const img = (f) => `<img loading="lazy" src="${rel(f.imagem)}" alt="${esc(p.titulo)}">`;
   // foto marcada "lado a lado" vai na mesma linha que a próxima
-  let htmlFotos = "";
+  const blocos = [];
   for (let k = 0; k < fotos.length; k++) {
-    if (fotos[k].lado_a_lado && fotos[k + 1]) { htmlFotos += `<div class="par">${img(fotos[k])}${img(fotos[k + 1])}</div>`; k++; }
-    else htmlFotos += img(fotos[k]);
+    if (fotos[k].lado_a_lado && fotos[k + 1]) { blocos.push(`<div class="par">${img(fotos[k])}${img(fotos[k + 1])}</div>`); k++; }
+    else blocos.push(img(fotos[k]));
   }
   app.innerHTML = `<div class="projeto">
     <header class="proj-topo"><a href="#" class="logo" aria-label="${esc(E.nome)}"></a>${menu("projetos")}</header>
     <div class="rolagem">
-    <div class="fotos">${fotos.length
-      ? htmlFotos
-      : `<div class="vazio">fotos ainda não adicionadas</div>`}</div>
+    <div class="fotos">${blocos.length ? blocos[0] : `<div class="vazio">fotos ainda não adicionadas</div>`}</div>
     <section class="fim">
       <div><h1>${esc(p.titulo)}</h1><p class="sub">${[p.localizacao, p.ano].filter(Boolean).map(esc).join(" · ")}</p></div>
       <div>
@@ -166,6 +166,7 @@ function projeto(slug) {
         ${ficha.length ? `<dl class="ficha">${ficha.map(([k, v]) => `<dt>${k}</dt><dd>${ligar(v)}</dd>`).join("")}</dl>` : ""}
       </div>
     </section>
+    ${blocos.length > 1 ? `<div class="fotos">${blocos.slice(1).join("")}</div>` : ""}
     <nav class="proj-rodape"><a href="#projetos">← Todos os projetos</a>${P.length > 1 ? `<a href="#p-${prox.slug}">Próximo: ${esc(prox.titulo)} →</a>` : ""}</nav>
     </div>
   </div>`;
