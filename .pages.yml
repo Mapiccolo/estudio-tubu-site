@@ -40,7 +40,7 @@ content:
             type: boolean
             default: false
       - name: texto
-        label: Texto curto (aparece no fim da página) — para pôr link numa palavra: [palavra](https://endereço)
+        label: "Texto curto (aparece abaixo da primeira foto) — para pôr link numa palavra: [palavra](https://endereço)"
         type: text
       - name: localizacao
         label: Localização
@@ -52,7 +52,7 @@ content:
         label: Área (m²)
         type: string
       - name: colaboradores
-        label: Colaboradores — para pôr link numa palavra: [palavra](https://endereço)
+        label: "Colaboradores — para pôr link numa palavra: [palavra](https://endereço)"
         type: text
       - name: fotografia
         label: Fotografia
@@ -61,15 +61,15 @@ content:
         label: Construção
         type: string
       - name: ficha_extra
-        label: Ficha técnica — itens extras (ex.: Marcenaria, Paisagismo)
+        label: "Ficha técnica — itens extras (ex.: Marcenaria, Paisagismo)"
         type: object
         list: true
         fields:
           - name: item
-            label: Nome do item (ex.: Marcenaria)
+            label: "Nome do item (ex.: Marcenaria)"
             type: string
           - name: valor
-            label: Quem fez (para link numa palavra: [palavra](https://endereço))
+            label: "Quem fez (para link numa palavra: [palavra](https://endereço))"
             type: string
       - name: cor_fundo
         label: Cor de fundo da página
@@ -98,7 +98,7 @@ content:
         label: Descrição curta
         type: string
       - name: sobre
-        label: Texto da página Sobre — para pôr link numa palavra: [palavra](https://endereço)
+        label: "Texto da página Sobre — para pôr link numa palavra: [palavra](https://endereço)"
         type: text
       - name: foto_sobre
         label: Foto da página Sobre (Marina)
