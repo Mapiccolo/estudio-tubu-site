@@ -40,7 +40,7 @@ img{display:block}
 /* logo em PNG usado como máscara: pinta com a cor escolhida no painel (cor do texto da página) */
 .abertura-logo{aspect-ratio:1245/794;background:currentColor;-webkit-mask:url(media/logo-estudio-tubu-vertical.png) center/contain no-repeat;mask:url(media/logo-estudio-tubu-vertical.png) center/contain no-repeat}
 
-/* SOBRE: arte da marca (2000 × 1126, faixas e arcos) parada no fundo cobrindo a tela.
+/* SOBRE: mesma arte da home (2282 × 1282) parada no fundo cobrindo a tela.
    Cabeçalho fixo; abaixo dele o conteúdo rola sem barra visível: texto à esquerda,
    foto da Marina à direita com os contatos logo abaixo */
 .sobre{height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
