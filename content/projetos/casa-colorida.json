@@ -59,6 +59,12 @@
   "area": "60 m2",
   "fotografia": "Ana Helena Lima",
   "construcao": "Augusto Martins",
+  "ficha_extra": [
+    {
+      "item": "Marcenaria",
+      "valor": "Arte na Montanha"
+    }
+  ],
   "cor_fundo": "Off White",
   "cor_texto": "Grafite"
 }
