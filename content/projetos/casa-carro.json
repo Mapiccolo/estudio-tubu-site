@@ -37,6 +37,12 @@
   "colaboradores": "Valentina Tong",
   "fotografia": "Valentina Tong",
   "construcao": "Status Marcenaria",
+  "ficha_extra": [
+    {
+      "item": "Marcenaria",
+      "valor": "Status Marcenaria"
+    }
+  ],
   "cor_fundo": "Off White",
   "cor_texto": "Grafite"
 }
