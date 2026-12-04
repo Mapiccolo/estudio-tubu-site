@@ -63,6 +63,12 @@
   "area": "350m2",
   "fotografia": "Manuel Sá",
   "construcao": "LV Engenhara",
+  "ficha_extra": [
+    {
+      "item": "Marcenaria",
+      "valor": "Maria Joaquina"
+    }
+  ],
   "cor_fundo": "Off White",
   "cor_texto": "Grafite"
 }
