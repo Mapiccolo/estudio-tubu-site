@@ -16,10 +16,13 @@ img{display:block}
 .projetos-arte{position:fixed;inset:0;width:100%;height:100%;z-index:0;transition:opacity .3s}
 .projetos>:not(.projetos-arte){position:relative;z-index:1}
 .projetos>.proj-topo{z-index:2}
-.projetos-corpo{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start;padding:4vh var(--m) 10vh}
+.projetos-corpo{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start;padding:4vh var(--m) 40px}
 .lista-projetos{flex:1 1 220px;max-width:280px;display:flex;flex-direction:column;gap:6px;list-style:none;font-size:17px}
 .lista-projetos a:hover,.lista-projetos a:focus,.lista-projetos a.ativo{opacity:1;text-decoration:underline;text-underline-offset:4px}
-.thumbs{flex:999 1 560px;min-width:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.thumbs{flex:999 1 560px;min-width:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;
+  /* duas fileiras de fotos 4:3 cabem na altura da tela (abaixo do cabeçalho de 169px), para não sobrar
+     uma rolagem de poucos pixels que só empurra as fotos; com mais de 6 projetos a página rola normalmente */
+  max-width:calc(2 * (100dvh - 169px - 4vh - 40px - 16px) + 32px)}
 .thumbs a{display:block}
 .thumb-foto{display:block;aspect-ratio:4/3;overflow:hidden;background:rgba(0,0,0,.12)}
 .thumb-nome{display:none}
@@ -96,7 +99,7 @@ img{display:block}
   .lista-projetos a{display:block;padding:6px 0}
   /* no celular a lista some e o nome de cada projeto aparece logo acima da foto */
   .lista-projetos{display:none}
-  .thumbs{grid-template-columns:1fr;gap:32px}
+  .thumbs{grid-template-columns:1fr;gap:32px;max-width:none}
   .thumb-nome{display:block;font-size:17px;margin-bottom:8px}
   .fotos{gap:28px;padding-inline:0}
   .fotos img{max-width:100%;max-height:none;width:100%}
