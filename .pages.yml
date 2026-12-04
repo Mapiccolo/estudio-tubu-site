@@ -40,7 +40,7 @@ content:
             type: boolean
             default: false
       - name: texto
-        label: Texto curto (aparece no fim da página)
+        label: Texto curto (aparece no fim da página) — para pôr link numa palavra: [palavra](https://endereço)
         type: text
       - name: localizacao
         label: Localização
@@ -52,7 +52,7 @@ content:
         label: Área (m²)
         type: string
       - name: colaboradores
-        label: Colaboradores
+        label: Colaboradores — para pôr link numa palavra: [palavra](https://endereço)
         type: text
       - name: fotografia
         label: Fotografia
@@ -72,7 +72,7 @@ content:
           values: [Grafite, Off White, Cinza, Cinza frio, Cinza quente, Verde musgo, Vinho, Vermelho, Laranja, Rosa, Azul]
 
   - name: estudio
-    label: Contato e rodapé
+    label: Sobre e contatos
     type: file
     path: content/estudio.json
     format: json
@@ -87,7 +87,7 @@ content:
         label: Descrição curta
         type: string
       - name: sobre
-        label: Texto da página Sobre
+        label: Texto da página Sobre — para pôr link numa palavra: [palavra](https://endereço)
         type: text
       - name: foto_sobre
         label: Foto da página Sobre (Marina)
@@ -142,32 +142,17 @@ content:
         options:
           values: [Grafite, Off White, Cinza, Cinza frio, Cinza quente, Verde musgo, Vinho, Vermelho, Laranja, Rosa, Azul]
       - name: sobre_fundo
-        label: Página Sobre — cor principal do fundo (vazio = azul original da arte)
+        label: Página Sobre — cor principal do fundo (vazio = Verde musgo)
         type: select
         options:
           values: [Grafite, Off White, Cinza, Cinza frio, Cinza quente, Verde musgo, Vinho, Vermelho, Laranja, Rosa, Azul]
       - name: sobre_formas
-        label: Página Sobre — cor das formas, faixa e círculo (vazio = laranja original da arte)
+        label: Página Sobre — cor das formas, faixas e arcos (vazio = Rosa)
         type: select
         options:
           values: [Grafite, Off White, Cinza, Cinza frio, Cinza quente, Verde musgo, Vinho, Vermelho, Laranja, Rosa, Azul]
       - name: sobre_texto
         label: Página Sobre — cor do texto e do logo (vazio = Grafite)
-        type: select
-        options:
-          values: [Grafite, Off White, Cinza, Cinza frio, Cinza quente, Verde musgo, Vinho, Vermelho, Laranja, Rosa, Azul]
-      - name: contato_fundo
-        label: Página de contato — cor principal do fundo (vazio = Verde musgo)
-        type: select
-        options:
-          values: [Grafite, Off White, Cinza, Cinza frio, Cinza quente, Verde musgo, Vinho, Vermelho, Laranja, Rosa, Azul]
-      - name: contato_formas
-        label: Página de contato — cor das formas, faixas e arcos (vazio = Rosa)
-        type: select
-        options:
-          values: [Grafite, Off White, Cinza, Cinza frio, Cinza quente, Verde musgo, Vinho, Vermelho, Laranja, Rosa, Azul]
-      - name: contato_texto
-        label: Página de contato — cor do texto e do logo (vazio = Cinza)
         type: select
         options:
           values: [Grafite, Off White, Cinza, Cinza frio, Cinza quente, Verde musgo, Vinho, Vermelho, Laranja, Rosa, Azul]

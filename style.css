@@ -26,7 +26,7 @@ img{display:block}
 .thumbs a:hover{opacity:1}
 .thumbs img{width:100%;height:100%;object-fit:cover}
 
-/* MENU: projetos, sobre, contato (canto superior direito) */
+/* MENU: projetos, sobre (canto superior direito) */
 .menu{display:flex;gap:28px;font-size:15px;font-weight:400;letter-spacing:.01em}
 .menu a[aria-current]{text-decoration:underline;text-underline-offset:4px}
 /* na abertura: menu no canto superior direito, no mesmo lugar das outras páginas */
@@ -40,54 +40,35 @@ img{display:block}
 /* logo em PNG usado como máscara: pinta com a cor escolhida no painel (cor do texto da página) */
 .abertura-logo{aspect-ratio:1245/794;background:currentColor;-webkit-mask:url(media/logo-estudio-tubu-vertical.png) center/contain no-repeat;mask:url(media/logo-estudio-tubu-vertical.png) center/contain no-repeat}
 
-/* SOBRE: arte de 2000 × 1249 que cobre a tela (azul, faixa e círculo laranja);
-   texto no lado esquerdo do círculo e a foto da Marina no lado direito */
-.sobre{--u:calc((max(100vw, 100vh * 2000 / 1249) + 6px) / 2000);--laranja:#EE7F31;min-height:100vh}
-.sobre-arte{position:fixed;inset:0;overflow:hidden;background:var(--fundo-sobre,#8CB4DB)}
-.palco-sobre,.sobre-corpo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:calc(var(--u) * 2000);height:calc(var(--u) * 1249)}
-.s-faixa{position:absolute;left:calc(var(--u) * 104);width:calc(var(--u) * 164);top:-100vh;bottom:-100vh;background:var(--laranja)}
-.s-circulo{position:absolute;left:calc(var(--u) * 502);top:calc(var(--u) * -140);width:calc(var(--u) * 1450);aspect-ratio:1;border-radius:50%;background:var(--laranja)}
-/* arco laranja nos cantos da direita: tudo além do raio 950 em volta do centro do círculo */
-.s-anel{position:absolute;left:calc(var(--u) * 1227);right:-100vw;top:-100vh;bottom:-100vh;
-  background:radial-gradient(circle farthest-corner at 0 calc(100vh + var(--u) * 585), transparent calc(var(--u) * 950), var(--laranja) calc(var(--u) * 950 + 1px))}
-.sobre .proj-topo{position:absolute;top:0;left:0;right:0;z-index:2}
-.sobre-corpo{position:fixed;z-index:1}
-.sobre-texto{position:absolute;left:calc(var(--u) * 600);width:calc(var(--u) * 520);top:calc(var(--u) * 585);transform:translateY(-50%);
-  max-height:calc(var(--u) * 900);overflow:auto;font-size:max(15px, calc(var(--u) * 22));line-height:1.45}
+/* SOBRE: arte da marca (2000 × 1126, faixas e arcos) parada no fundo cobrindo a tela.
+   Cabeçalho fixo; abaixo dele o conteúdo rola sem barra visível: texto à esquerda,
+   foto da Marina à direita com os contatos logo abaixo */
+.sobre{height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+.sobre-arte{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+.sobre .proj-topo{z-index:2}
+.sobre-rolagem{position:relative;z-index:1;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}
+.sobre-rolagem::-webkit-scrollbar{display:none}
+.sobre-corpo{display:grid;grid-template-columns:minmax(0,560px) minmax(220px,340px);justify-content:center;column-gap:clamp(48px,9vw,160px);
+  align-items:start;padding:6vh var(--m) 16vh}
+.sobre-texto{font-size:19px;line-height:1.5}
 .sobre-texto p{white-space:pre-line}
 .sobre-texto p+p{margin-top:1em}
-/* foto redonda, centrada na mesma altura do círculo laranja */
-.sobre-foto{position:absolute;left:calc(var(--u) * 1158);top:calc(var(--u) * 327);width:calc(var(--u) * 516);height:calc(var(--u) * 516);margin:0;border-radius:50%;overflow:hidden}
+.sobre-texto a,.fim .texto a,.ficha a{text-decoration:underline;text-underline-offset:3px}
+/* foto e contatos acompanham a rolagem do texto, presos no alto */
+.sobre-lado{position:sticky;top:0}
+.sobre-foto{width:100%;aspect-ratio:1;margin:0;border-radius:50%;overflow:hidden}
 .sobre-foto img{width:100%;height:100%;object-fit:cover}
-.sobre-foto.vazia{border:1px solid currentColor;display:flex;align-items:center;justify-content:center;font-size:max(13px, calc(var(--u) * 18))}
+.sobre-foto.vazia{border:1px solid currentColor;display:flex;align-items:center;justify-content:center;font-size:15px}
 .sobre-foto.vazia span{opacity:.55}
-/* tela em pé ou baixa demais: a arte fica de fundo e o conteúdo desce em coluna (foto, depois texto) */
-@media (max-aspect-ratio:11/10), (max-height:520px){
-  /* cabeçalho fixo e só o conteúdo rola abaixo dele */
-  .sobre{height:100vh;height:100dvh;min-height:0;display:flex;flex-direction:column;overflow:hidden}
-  .sobre .proj-topo{position:relative;flex:none}
-  .sobre-corpo{position:relative;left:auto;top:auto;transform:none;width:auto;height:auto;flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:32px;padding:16px 24px 64px}
-  .sobre-corpo>*{max-width:560px;flex-shrink:0}
-  .sobre-foto{order:-1}
-  .sobre-texto,.sobre-foto{position:static;transform:none;width:auto;max-height:none;overflow:visible}
-  .sobre-texto{font-size:18px}
-  .sobre-foto{width:min(100%, 340px);height:auto;aspect-ratio:1;overflow:hidden}
-  /* celular: um círculo enorme da cor das formas ocupa a tela; o fundo aparece só como um arco à esquerda.
-     Foto e texto ficam dentro do círculo */
-  .palco-sobre{left:0;top:0;transform:none;width:100%;height:100%}
-  .s-faixa,.s-anel{display:none}
-  .s-circulo{width:220vh;left:6vw;top:calc(50% - 110vh)}
-  .sobre-corpo{padding-left:calc(6vw + 74px)}
-}
-
-/* CONTATO: arte de 2000 × 1126 que cobre a tela; os contatos ficam onde estava o logo central da arte */
-.contato{--u:calc((max(100vw, 100vh * 2000 / 1126) + 6px) / 2000);min-height:100vh}
-.contato-arte{position:fixed;inset:0;width:100%;height:100%}
-.contato .proj-topo{position:fixed;left:0;right:0;z-index:2}
-.palco-contato{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:calc(var(--u) * 2000);height:calc(var(--u) * 1126);z-index:1;pointer-events:none}
-.contato-lista{position:absolute;left:calc(var(--u) * 850);top:calc(var(--u) * 510);list-style:none;pointer-events:auto;
-  display:flex;flex-direction:column;gap:.35em;font-size:max(16px, calc(var(--u) * 24));line-height:1.3}
+.contato-lista{list-style:none;margin-top:28px;display:flex;flex-direction:column;gap:.3em;font-size:17px;line-height:1.35}
 .contato-lista a{text-decoration:underline;text-underline-offset:4px}
+/* celular e telas em pé: uma coluna, foto e contatos primeiro e o texto embaixo */
+@media (max-width:760px), (max-aspect-ratio:11/10){
+  .sobre-corpo{grid-template-columns:minmax(0,560px);row-gap:32px;padding:16px 24px 64px}
+  .sobre-lado{position:static;order:-1}
+  .sobre-foto{width:min(100%,300px)}
+  .sobre-texto{font-size:17px}
+}
 
 /* PROJETO */
 
