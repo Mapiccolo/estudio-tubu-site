@@ -43,7 +43,7 @@ img{display:block}
 .sobre-rolagem::-webkit-scrollbar{display:none}
 .sobre-corpo{display:grid;grid-template-columns:minmax(0,560px) minmax(220px,340px);justify-content:center;column-gap:clamp(48px,9vw,160px);
   align-items:start;padding:6vh var(--m) 0}
-.sobre-texto{font-size:19px;line-height:1.5;padding-bottom:16vh}
+.sobre-texto{font-size:19px;line-height:1.5;padding-bottom:40px}
 .sobre-texto p{white-space:pre-line}
 .sobre-texto p+p{margin-top:1em}
 .sobre-texto a,.fim .texto a,.ficha a{text-decoration:underline;text-underline-offset:3px}
